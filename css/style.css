@@ -1,0 +1,29 @@
+.aligment {
+    text-align: center;
+}
+.textcolor1 {
+    color: red;
+}
+.textcolor2 {
+    color: purple;
+}
+.textcolor3{
+    color: orange;
+}
+.no-bullet {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* li'ler arası boşluk */
+    list-style: none; /* noktalar gitsin istersen */
+    padding: 0;
+    margin: 0;
+}
+.listbulletaligment {
+    list-style-position: inside;
+}
+.imagesize img{
+    width: 200px;
+    height: auto;
+}
+
+
